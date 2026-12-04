@@ -48,3 +48,107 @@
 [2026-12-01T11:01:19.495Z] [INFO] log Shutdown request received from client editor-17976-7i013x
 [2026-12-01T11:01:19.497Z] [INFO] log Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
 [2026-12-01T11:01:19.498Z] [INFO] log Shutdown: Initiating graceful shutdown: Shutdown requested by client
+[2026-12-02T09:01:47.562Z] [INFO] relay.startup port=9001 mcpClientPort=9002 editorPid=10340
+[2026-12-02T09:01:47.563Z] [INFO] log === RELAY SERVER STARTED === (unity-ai-relay v1.0.12-build.100)
+[2026-12-02T09:01:47.570Z] [INFO] log TLS trust: NODE_USE_SYSTEM_CA=on systemCAs=69 bundledCAs=118
+[2026-12-02T09:01:47.570Z] [INFO] log Starting relay server...
+[2026-12-02T09:01:47.571Z] [INFO] log Command line arguments: ["bun","B:/~BUN/root/relay_win.exe","--relay","--port","9001","--mcp-client-port","9002","--editor-pid","10340","--shutdown-delay","180","--log-dir","C:\\Users\\ihub\\Documents\\GitHub\\3DModels\\espVRna_VFX\\Logs"]
+[2026-12-02T09:01:47.571Z] [INFO] log Parsed config: {"port":9001,"mcpClientPort":9002,"editorPid":"10340","shutdownDelaySeconds":180}
+[2026-12-02T09:01:47.572Z] [INFO] log Initializing relay components...
+[2026-12-02T09:01:47.572Z] [INFO] log Creating RelayEditor...
+[2026-12-02T09:01:47.577Z] [INFO] log WebSocket server started
+[2026-12-02T09:01:47.577Z] [INFO] log Relay server initialization completed
+[2026-12-02T09:01:47.579Z] [INFO] log MCP Client initialized at port: 9002
+[2026-12-02T09:01:47.582Z] [WARN] log [shell-env] Shell environment did not contain a PATH variable
+[2026-12-02T09:01:47.583Z] [INFO] log Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-12-02T09:01:48.175Z] [INFO] log Unity client connected with ID: editor-10340-5recww (relay 1.0.12-build.100)
+[2026-12-02T09:01:48.176Z] [INFO] connection.established clientId=editor-10340-5recww port=9001
+[2026-12-02T09:01:48.536Z] [DEBUG] message.received type=gateway/providers_request
+[2026-12-02T09:01:48.543Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
+[2026-12-02T09:01:48.600Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
+[2026-12-02T09:01:48.600Z] [DEBUG] log Sent provider versions: 2 providers
+[2026-12-02T10:12:16.177Z] [INFO] log Shutdown request received from client editor-10340-5recww
+[2026-12-02T10:12:16.178Z] [INFO] log Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[2026-12-02T10:12:16.178Z] [INFO] log Shutdown: Initiating graceful shutdown: Shutdown requested by client
+[2026-12-02T12:16:35.424Z] [INFO] relay.startup port=9001 mcpClientPort=9002 editorPid=19836
+[2026-12-02T12:16:35.425Z] [INFO] log === RELAY SERVER STARTED === (unity-ai-relay v1.0.12-build.100)
+[2026-12-02T12:16:35.431Z] [INFO] log TLS trust: NODE_USE_SYSTEM_CA=on systemCAs=69 bundledCAs=118
+[2026-12-02T12:16:35.432Z] [INFO] log Starting relay server...
+[2026-12-02T12:16:35.432Z] [INFO] log Command line arguments: ["bun","B:/~BUN/root/relay_win.exe","--relay","--port","9001","--mcp-client-port","9002","--editor-pid","19836","--shutdown-delay","180","--log-dir","C:\\Users\\ihub\\Documents\\GitHub\\3DModels\\espVRna_VFX\\Logs"]
+[2026-12-02T12:16:35.432Z] [INFO] log Parsed config: {"port":9001,"mcpClientPort":9002,"editorPid":"19836","shutdownDelaySeconds":180}
+[2026-12-02T12:16:35.433Z] [INFO] log Initializing relay components...
+[2026-12-02T12:16:35.433Z] [INFO] log Creating RelayEditor...
+[2026-12-02T12:16:35.438Z] [INFO] log WebSocket server started
+[2026-12-02T12:16:35.438Z] [INFO] log Relay server initialization completed
+[2026-12-02T12:16:35.440Z] [INFO] log MCP Client initialized at port: 9002
+[2026-12-02T12:16:35.443Z] [WARN] log [shell-env] Shell environment did not contain a PATH variable
+[2026-12-02T12:16:35.444Z] [INFO] log Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-12-02T12:16:36.004Z] [INFO] log Unity client connected with ID: editor-19836-t1mmfk (relay 1.0.12-build.100)
+[2026-12-02T12:16:36.005Z] [INFO] connection.established clientId=editor-19836-t1mmfk port=9001
+[2026-12-02T12:16:36.829Z] [DEBUG] message.received type=gateway/providers_request
+[2026-12-02T12:16:36.835Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
+[2026-12-02T12:16:36.886Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
+[2026-12-02T12:16:36.887Z] [DEBUG] log Sent provider versions: 2 providers
+[2026-12-02T12:56:54.125Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-12-02T12:56:54.126Z] [DEBUG] acp.queue.pause depth=0
+[2026-12-02T12:56:54.126Z] [INFO] log Client disconnected - blocking and caching for recovery
+[2026-12-02T12:56:54.126Z] [WARN] connection.lost clientId=null
+[2026-12-02T12:56:54.127Z] [WARN] log Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-12-02T12:56:54.127Z] [INFO] log Auto-shutdown timer started due to client disconnection
+[2026-12-03T08:15:05.245Z] [INFO] relay.startup port=9001 mcpClientPort=9002 editorPid=7708
+[2026-12-03T08:15:05.246Z] [INFO] log === RELAY SERVER STARTED === (unity-ai-relay v1.0.12-build.100)
+[2026-12-03T08:15:05.253Z] [INFO] log TLS trust: NODE_USE_SYSTEM_CA=on systemCAs=69 bundledCAs=118
+[2026-12-03T08:15:05.253Z] [INFO] log Starting relay server...
+[2026-12-03T08:15:05.253Z] [INFO] log Command line arguments: ["bun","B:/~BUN/root/relay_win.exe","--relay","--port","9001","--mcp-client-port","9002","--editor-pid","7708","--shutdown-delay","180","--log-dir","C:\\Users\\ihub\\Documents\\GitHub\\3DModels\\espVRna_VFX\\Logs"]
+[2026-12-03T08:15:05.254Z] [INFO] log Parsed config: {"port":9001,"mcpClientPort":9002,"editorPid":"7708","shutdownDelaySeconds":180}
+[2026-12-03T08:15:05.254Z] [INFO] log Initializing relay components...
+[2026-12-03T08:15:05.255Z] [INFO] log Creating RelayEditor...
+[2026-12-03T08:15:05.259Z] [INFO] log WebSocket server started
+[2026-12-03T08:15:05.261Z] [INFO] log Relay server initialization completed
+[2026-12-03T08:15:05.262Z] [INFO] log MCP Client initialized at port: 9002
+[2026-12-03T08:15:05.264Z] [WARN] log [shell-env] Shell environment did not contain a PATH variable
+[2026-12-03T08:15:05.265Z] [INFO] log Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-12-03T08:15:05.832Z] [INFO] log Unity client connected with ID: editor-7708-x6snvy (relay 1.0.12-build.100)
+[2026-12-03T08:15:05.832Z] [INFO] connection.established clientId=editor-7708-x6snvy port=9001
+[2026-12-03T08:15:06.608Z] [DEBUG] message.received type=gateway/providers_request
+[2026-12-03T08:15:06.616Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
+[2026-12-03T08:15:06.671Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
+[2026-12-03T08:15:06.672Z] [DEBUG] log Sent provider versions: 2 providers
+[2026-12-03T08:55:21.585Z] [INFO] log Shutdown request received from client editor-7708-x6snvy
+[2026-12-03T08:55:21.587Z] [INFO] log Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[2026-12-03T08:55:21.587Z] [INFO] log Shutdown: Initiating graceful shutdown: Shutdown requested by client
+[2026-12-03T08:57:03.063Z] [INFO] relay.startup port=9001 mcpClientPort=9002 editorPid=5028
+[2026-12-03T08:57:03.063Z] [INFO] log === RELAY SERVER STARTED === (unity-ai-relay v1.0.12-build.100)
+[2026-12-03T08:57:03.070Z] [INFO] log TLS trust: NODE_USE_SYSTEM_CA=on systemCAs=69 bundledCAs=118
+[2026-12-03T08:57:03.071Z] [INFO] log Starting relay server...
+[2026-12-03T08:57:03.071Z] [INFO] log Command line arguments: ["bun","B:/~BUN/root/relay_win.exe","--relay","--port","9001","--mcp-client-port","9002","--editor-pid","5028","--shutdown-delay","180","--log-dir","C:\\Users\\ihub\\Documents\\GitHub\\3DModels\\espVRna_VFX\\Logs"]
+[2026-12-03T08:57:03.071Z] [INFO] log Parsed config: {"port":9001,"mcpClientPort":9002,"editorPid":"5028","shutdownDelaySeconds":180}
+[2026-12-03T08:57:03.072Z] [INFO] log Initializing relay components...
+[2026-12-03T08:57:03.072Z] [INFO] log Creating RelayEditor...
+[2026-12-03T08:57:03.076Z] [INFO] log WebSocket server started
+[2026-12-03T08:57:03.078Z] [INFO] log Relay server initialization completed
+[2026-12-03T08:57:03.079Z] [INFO] log MCP Client initialized at port: 9002
+[2026-12-03T08:57:03.081Z] [WARN] log [shell-env] Shell environment did not contain a PATH variable
+[2026-12-03T08:57:03.082Z] [INFO] log Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-12-03T08:57:03.663Z] [INFO] log Unity client connected with ID: editor-5028-4nvrzc (relay 1.0.12-build.100)
+[2026-12-03T08:57:03.664Z] [INFO] connection.established clientId=editor-5028-4nvrzc port=9001
+[2026-12-03T08:57:04.242Z] [DEBUG] message.received type=gateway/providers_request
+[2026-12-03T08:57:04.250Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
+[2026-12-03T08:57:04.304Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
+[2026-12-03T08:57:04.304Z] [DEBUG] log Sent provider versions: 2 providers
+[2026-12-03T10:21:14.600Z] [INFO] log Domain reload signal received from client editor-5028-4nvrzc
+[2026-12-03T10:21:14.601Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-12-03T10:21:14.602Z] [DEBUG] acp.queue.pause depth=0
+[2026-12-03T10:21:14.608Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-12-03T10:21:14.608Z] [DEBUG] acp.queue.pause depth=0
+[2026-12-03T10:21:14.609Z] [INFO] log Client disconnected - blocking and caching for recovery
+[2026-12-03T10:21:14.609Z] [WARN] connection.lost clientId=null
+[2026-12-03T10:21:14.610Z] [WARN] log Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-12-03T10:21:14.611Z] [INFO] log Auto-shutdown timer started due to client disconnection
+[2026-12-03T10:21:27.757Z] [DEBUG] log Relay->Editor communication is unblocked
+[2026-12-03T10:21:27.757Z] [INFO] log Unity client connected with ID: editor-5028-ymal7h (relay 1.0.12-build.100)
+[2026-12-03T10:21:27.757Z] [INFO] connection.established clientId=editor-5028-ymal7h port=9001
+[2026-12-03T10:21:29.159Z] [DEBUG] message.received type=gateway/providers_request
+[2026-12-03T10:21:29.165Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
+[2026-12-03T10:21:29.213Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
+[2026-12-03T10:21:29.214Z] [DEBUG] log Sent provider versions: 2 providers

@@ -20,7 +20,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Shader Graphs_LightParticle
+  m_Name: LightParticle
   m_Shader: {fileID: -6465566751694194690, guid: e73bb78065f65f949a4fd146751ade5a, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
@@ -37,11 +37,11 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _LeftButtomFront:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 1d2111e37173df54d8c0d6eba50f4ad8, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _RightTopBack:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 84a8ad1e4d319dc459d517def738f220, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
