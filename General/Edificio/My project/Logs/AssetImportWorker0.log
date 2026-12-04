@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-hwl" at "2026-12-04T08:28:44.9029378Z"
 Built from '6000.4/staging' branch; Version is '6000.4.0f1 (8cf496087c8f) revision 9237654'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-hwl" at "2026-12-04T08:10:59.1846978Z"
-OS: 'Windows 11  (10.0.26300) Core' Language: 'ca' Physical Memory: 32581 MB
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'ca' Physical Memory: 15282 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-04T08:10:59Z
+Date: 2026-12-04T08:28:44Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.4.0f1\Editor\Unity.exe
@@ -15,24 +15,24 @@ C:\Program Files\Unity\Hub\Editor\6000.4.0f1\Editor\Unity.exe
 -name
 AssetImportWorker0
 -projectPath
-C:/Users/hwl/Desktop/My project
+C:/Users/hwl/Downloads/3DModels/General/Edificio/My project
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-59842
+64958
 -licensingIpc
 LicenseClient-hwl
 -force-d3d12
 -job-worker-count
-9
+7
 -background-job-worker-count
 8
 -gc-helper-count
 1
 -name
 AssetImport
-Successfully changed project path to: C:/Users/hwl/Desktop/My project
-C:/Users/hwl/Desktop/My project
+Successfully changed project path to: C:/Users/hwl/Downloads/3DModels/General/Edificio/My project
+C:/Users/hwl/Downloads/3DModels/General/Edificio/My project
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
@@ -68,27 +68,20 @@ C:/Users/hwl/Desktop/My project
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [25512]  Target information:
+Player connection [22868]  Target information:
 
-Player connection [25512]  * "[IP] 172.20.27.216 [Port] 0 [Flags] 2 [Guid] 3809698237 [EditorId] 3809698237 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-L49GVOP) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [22868]  * "[IP] 172.20.27.219 [Port] 0 [Flags] 2 [Guid] 244430391 [EditorId] 244430391 [Version] 1048832 [Id] WindowsEditor(7,WIN-RR4IIBPL2HA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [25512]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 3809698237 [EditorId] 3809698237 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-L49GVOP) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [22868]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 244430391 [EditorId] 244430391 [Version] 1048832 [Id] WindowsEditor(7,WIN-RR4IIBPL2HA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [25512] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [25512] Host joined alternative multi-casting on [225.0.0.222:34997]...
-JobSystem: Creating JobQueue using job-worker-count value 9
+Player connection [22868]  * "[IP] 172.21.208.1 [Port] 0 [Flags] 2 [Guid] 244430391 [EditorId] 244430391 [Version] 1048832 [Id] WindowsEditor(7,WIN-RR4IIBPL2HA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [22868]  * "[IP] 10.223.6.190 [Port] 0 [Flags] 2 [Guid] 244430391 [EditorId] 244430391 [Version] 1048832 [Id] WindowsEditor(7,WIN-RR4IIBPL2HA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [22868] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [22868] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 12768, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
-[Licensing::Module] LicensingClient has failed validation; ignoring
-[Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.19.0+4cc3dda
-  Session Id:              dea11b8647a04f1fb030c656f434375c
-  Correlation Id:          baa12b156f3d693a2e3024975a3146f9
-  External correlation Id: 3690846064103246165
-  Machine Id:              0XKj+9RFwGOOPYGaYmNyrWT8x/M=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-hwl" (connect: 0.00s, validation: 0.00s, handshake: 0.19s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-hwl-notifications" at "2026-12-04T08:10:59.3790945Z"
-[Licensing::Module] Licensing Background thread has ended after 0.19s
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
 Library Redirect Path: Library/
@@ -98,30 +91,37 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 50.88 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 12.25 ms, found 4 plugins.
 Initialize engine version: 6000.4.0f1 (8cf496087c8f)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.4.0f1/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/hwl/Desktop/My project/Assets
+[Subsystems] Discovering subsystems at path C:/Users/hwl/Downloads/3DModels/General/Edificio/My project/Assets
 Forcing GfxDevice: Direct3D 12
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
 d3d12: failed to query info queue interface (0x80004002).
 Direct3D:
-    Version:         Direct3D 12 [level 12.2]
-    Renderer:        NVIDIA GeForce RTX 4060 (ID=0x2882)
-    Vendor:          NVIDIA
-    VRAM:            7956 MB
-    App VRAM Budget: 7188 MB
-    Driver:          32.0.16.1088
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        AMD Radeon (TM) Graphics (ID=0x15e7)
+    Vendor:          ATI
+    VRAM:            7641 MB
+    App VRAM Budget: 7960 MB
+    Driver:          31.0.21905.1001
+    Unified Memory Architecture
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-hwl"
+[Licensing::IpcConnector] LicenseClient-hwl channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-hwl-6000.4.0" at "2026-12-04T08:28:47.0082496Z"
 Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.4.0f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.4.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.4.0f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56652
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56612
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.001658 seconds.
+Registered in 0.002908 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -129,30 +129,39 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.316 seconds
-Domain Reload Profiling: 1986ms
-	BeginReloadAssembly (301ms)
-	RebuildCommonClasses (638ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (51ms)
-	LoadAllAssembliesAndSetupDomain (669ms)
-		LoadAssemblies (298ms)
-		AnalyzeDomain (662ms)
-			TypeCache.Refresh (661ms)
-				TypeCache.ScanAssembly (411ms)
-	FinalizeReload (317ms)
+- Finished resetting the current domain, in  0.872 seconds
+Domain Reload Profiling: 1949ms
+	BeginReloadAssembly (361ms)
+	RebuildCommonClasses (75ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (185ms)
+	LoadAllAssembliesAndSetupDomain (420ms)
+		LoadAssemblies (353ms)
+		AnalyzeDomain (400ms)
+			TypeCache.Refresh (398ms)
+				TypeCache.ScanAssembly (366ms)
+	FinalizeReload (875ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (35ms)
-			BeforeProcessingInitializeOnLoad (69ms)
-			ProcessInitializeOnLoadAttributes (95ms)
-			ProcessInitializeOnLoadMethodAttributes (64ms)
+			InitializePlatformSupportModulesInManaged (105ms)
+			BeforeProcessingInitializeOnLoad (207ms)
+			ProcessInitializeOnLoadAttributes (224ms)
+			ProcessInitializeOnLoadMethodAttributes (216ms)
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              266a54b0c05b4249bf56617cd9e9c811
+  Correlation Id:          7ad1c4f27e722ad199c319de8327bfbe
+  External correlation Id: 4881904386760100880
+  Machine Id:              Sp0Qn5kCtEUSfIVeh8UXfclxtGc=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-hwl-6000.4.0" (connect: 0.00s, validation: 0.00s, handshake: 2.52s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-hwl-6000.4.0-notifications" at "2026-12-04T08:28:49.5322893Z"
+[Licensing::Module] Licensing Background thread has ended after 4.63s
 ========================================================================
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
-  Id: 6872784183562-UnityPersXXXX
+  Id: 6872484935456-UnityPersXXXX
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
@@ -172,48 +181,112 @@ Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshP
 Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
 Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
 Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Refreshing native plugins compatible for Editor in 4.28 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 3.85 ms, found 4 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.483 seconds
-Domain Reload Profiling: 1046ms
-	BeginReloadAssembly (142ms)
-		DisableScriptedObjects (4ms)
-		CreateAndSetChildDomain (20ms)
-	RebuildCommonClasses (28ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (52ms)
-	LoadAllAssembliesAndSetupDomain (331ms)
-		LoadAssemblies (252ms)
-		AnalyzeDomain (154ms)
-			TypeCache.Refresh (119ms)
-				TypeCache.ScanAssembly (109ms)
-			BuildScriptInfoCaches (30ms)
-			ResolveRequiredComponents (4ms)
-	FinalizeReload (483ms)
+- Finished resetting the current domain, in  0.996 seconds
+Domain Reload Profiling: 2971ms
+	BeginReloadAssembly (413ms)
+		DisableScriptedObjects (11ms)
+		CreateAndSetChildDomain (67ms)
+	RebuildCommonClasses (64ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (140ms)
+	LoadAllAssembliesAndSetupDomain (1342ms)
+		LoadAssemblies (1180ms)
+		AnalyzeDomain (417ms)
+			TypeCache.Refresh (338ms)
+				TypeCache.ScanAssembly (294ms)
+			BuildScriptInfoCaches (69ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (997ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (99ms)
-			ProcessInitializeOnLoadAttributes (231ms)
-			ProcessInitializeOnLoadMethodAttributes (37ms)
-			AfterProcessingInitializeOnLoad (6ms)
-		AwakeInstancesAfterBackupRestoration (5ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (224ms)
+			ProcessInitializeOnLoadAttributes (468ms)
+			ProcessInitializeOnLoadMethodAttributes (65ms)
+			AfterProcessingInitializeOnLoad (10ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 10.06 ms, found 4 plugins.
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4151 unused Assets / (1.3 MB). Loaded Objects now: 4754.
-Memory consumption went from 107.2 MB to 105.9 MB.
-Total: 4.746800 ms (FindLiveObjects: 0.313500 ms CreateObjectMapping: 0.225900 ms MarkObjects: 3.271400 ms  DeleteObjects: 0.934400 ms)
+Unloading 4151 unused Assets / (1.2 MB). Loaded Objects now: 4752.
+Memory consumption went from 108.6 MB to 107.5 MB.
+Total: 18.441300 ms (FindLiveObjects: 1.444000 ms CreateObjectMapping: 0.722400 ms MarkObjects: 12.621700 ms  DeleteObjects: 3.647800 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 173974.474965 seconds.
-  path: Assets/_Recovery/0 (1).unity
-  importAddress: Guid(371672556bd6423468ca09d688f64936) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/_Recovery/0 (1).unity using Guid(371672556bd6423468ca09d688f64936) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c77a8d17ffe3561008066994aeb450e8') in 0.0535083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=99bbf714aa91e6ed191b50613cc7d775 DependenciesID=3182bc689874b1e0f1ba0098bf03ecf0 StaticDependenciesID=a29b5cd76199ca8c6c0f77af483973a0 
+  Time since last request: 174816.057346 seconds.
+  path: Assets/baño.fbx
+  importAddress: Guid(09b3481269dfa9945abeca450e48c4c1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/baño.fbx using Guid(09b3481269dfa9945abeca450e48c4c1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '43b82a8a60a937c796575d30b14e53bd') in 0.2990544 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d763128cff924955da77eb58cfd44a5e DependenciesID=11c41539e6a48f32e3d8d9de3d7fd6e7 StaticDependenciesID=17019a38dda785bec78eb938dd7238b0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/Cocina.fbx
+  importAddress: Guid(e5adcbc87a15db64ba4609dbcece0566) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Cocina.fbx using Guid(e5adcbc87a15db64ba4609dbcece0566) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b923818b999d49f64c91bd7147b5a40b') in 0.0420264 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2834dd09aea48e56f8e9d23cbf8a7a62 DependenciesID=037f93a910fb2e74f940fbe0d5107ca8 StaticDependenciesID=f51cf67677746ed8d16e5e4ceef28d94 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000084 seconds.
+  path: Assets/Mesa.fbx
+  importAddress: Guid(6af030144a40e464ca104e8d9266f21a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Mesa.fbx using Guid(6af030144a40e464ca104e8d9266f21a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '89c4a2602d0029fafe7c461ec3dfeccd') in 0.2000454 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bea0942d0ac07f62bdd57bd8534bba61 DependenciesID=fac05b7fbb2e07344a987f5dd505d935 StaticDependenciesID=5ae10d950b1266d782623003b89042f4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/scripts/PlayerController.cs
+  importAddress: Guid(95b77c15ca1dce340b05def6ddc7be1b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/scripts/PlayerController.cs using Guid(95b77c15ca1dce340b05def6ddc7be1b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f4d9e45d192aa9ea7341dc917ffb2592') in 0.0241762 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e11f43285cb09151cb3a81a9d299fe8 DependenciesID=84354d12148f1d9d196d9d4bff428e7b StaticDependenciesID=43774929bc497818b392164798aaface 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/New Terrain.asset
+  importAddress: Guid(edcb01219be223a4e96d5be3ec583ee8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/New Terrain.asset using Guid(edcb01219be223a4e96d5be3ec583ee8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '91b192d87b7f9d65258335f385ba8292') in 0.03167 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=708b1631641e4a8d35ed73f6c2cc351a DependenciesID=4581821e687444134cd5340ae7cf55b6 StaticDependenciesID=5f7421b5b79c8158f3f0ab20ae72e242 
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/MesitaTaza.fbx
+  importAddress: Guid(43ac359059327fb48ae8758a89f4ebd5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/MesitaTaza.fbx using Guid(43ac359059327fb48ae8758a89f4ebd5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c88cacfe97f36dba03f1910cd9600a3c') in 0.0292548 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8c4c53c96b1634c6949f6235b0c2672f DependenciesID=4b051ad72af9bf81ea3731b912f62e13 StaticDependenciesID=ade07a65cd0662bd9ecf4e8cdd21252d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/edifii1 6.fbx
+  importAddress: Guid(02e1c7b7c50cdc64da2ebb3c8733a4c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/edifii1 6.fbx using Guid(02e1c7b7c50cdc64da2ebb3c8733a4c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '3a2e7e5aa8875f98b7cb748d8a9d9c7f') in 0.195501 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3655a28dd0d439e2df58ae8818f50627 DependenciesID=2c66f735b60031070ec8dc79665fa386 StaticDependenciesID=34dae9721cd2fe318facee5f61746cdc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 31
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/MesitaTaza.fbx
+  importAddress: Guid(43ac359059327fb48ae8758a89f4ebd5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MesitaTaza.fbx using Guid(43ac359059327fb48ae8758a89f4ebd5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd923a26fb6f3eaf13a35a2149b51aa5b') in 0.1332633 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b94ff6dacf54e7b989cf8dcb4787e877 DependenciesID=313d41970b528617193f22f5ad4170b3 StaticDependenciesID=e87103b22497145e7ff58250b5b58258 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
