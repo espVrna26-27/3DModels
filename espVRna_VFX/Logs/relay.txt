@@ -152,3 +152,28 @@
 [2026-12-03T10:21:29.165Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
 [2026-12-03T10:21:29.213Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
 [2026-12-03T10:21:29.214Z] [DEBUG] log Sent provider versions: 2 providers
+[2026-12-04T09:36:19.977Z] [INFO] relay.startup port=9001 mcpClientPort=9002 editorPid=18348
+[2026-12-04T09:36:19.978Z] [INFO] log === RELAY SERVER STARTED === (unity-ai-relay v1.0.12-build.100)
+[2026-12-04T09:36:19.985Z] [INFO] log TLS trust: NODE_USE_SYSTEM_CA=on systemCAs=69 bundledCAs=118
+[2026-12-04T09:36:19.985Z] [INFO] log Starting relay server...
+[2026-12-04T09:36:19.986Z] [INFO] log Command line arguments: ["bun","B:/~BUN/root/relay_win.exe","--relay","--port","9001","--mcp-client-port","9002","--editor-pid","18348","--shutdown-delay","180","--log-dir","C:\\Users\\ihub\\Documents\\GitHub\\3DModels\\espVRna_VFX\\Logs"]
+[2026-12-04T09:36:19.986Z] [INFO] log Parsed config: {"port":9001,"mcpClientPort":9002,"editorPid":"18348","shutdownDelaySeconds":180}
+[2026-12-04T09:36:19.987Z] [INFO] log Initializing relay components...
+[2026-12-04T09:36:19.987Z] [INFO] log Creating RelayEditor...
+[2026-12-04T09:36:19.993Z] [INFO] log WebSocket server started
+[2026-12-04T09:36:19.993Z] [INFO] log Relay server initialization completed
+[2026-12-04T09:36:19.994Z] [INFO] log MCP Client initialized at port: 9002
+[2026-12-04T09:36:19.996Z] [WARN] log [shell-env] Shell environment did not contain a PATH variable
+[2026-12-04T09:36:19.998Z] [INFO] log Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-12-04T09:36:20.591Z] [INFO] log Unity client connected with ID: editor-18348-gxmpm2 (relay 1.0.12-build.100)
+[2026-12-04T09:36:20.592Z] [INFO] connection.established clientId=editor-18348-gxmpm2 port=9001
+[2026-12-04T09:36:20.735Z] [DEBUG] message.received type=gateway/providers_request
+[2026-12-04T09:36:20.743Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
+[2026-12-04T09:36:20.797Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
+[2026-12-04T09:36:20.797Z] [DEBUG] log Sent provider versions: 2 providers
+[2026-12-04T11:47:43.640Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-12-04T11:47:43.642Z] [DEBUG] acp.queue.pause depth=0
+[2026-12-04T11:47:43.642Z] [INFO] log Client disconnected - blocking and caching for recovery
+[2026-12-04T11:47:43.642Z] [WARN] connection.lost clientId=null
+[2026-12-04T11:47:43.643Z] [WARN] log Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-12-04T11:47:43.644Z] [INFO] log Auto-shutdown timer started due to client disconnection
