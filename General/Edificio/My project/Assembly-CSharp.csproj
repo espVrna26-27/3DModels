@@ -61,6 +61,8 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.4.0f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\scripts\OpenableElement.cs" />
+    <Compile Include="Assets\scripts\OpeningClickInteractor.cs" />
     <Compile Include="Assets\scripts\PlayerController.cs" />
   </ItemGroup>
   <ItemGroup>
