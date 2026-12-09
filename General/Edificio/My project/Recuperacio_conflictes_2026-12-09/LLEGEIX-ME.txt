@@ -1,0 +1,1 @@
+Còpia dels fitxers amb conflictes que hi havia al commit a5cdad8c abans de recuperar la versió 808a15cb.

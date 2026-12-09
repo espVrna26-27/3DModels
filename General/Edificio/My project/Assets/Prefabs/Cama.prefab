@@ -1,10 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
-<<<<<<< Updated upstream
 --- !u!1 &1686439274780037603
-=======
---- !u!1 &6074586960417665574
->>>>>>> Stashed changes
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -12,17 +8,10 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-<<<<<<< Updated upstream
   - component: {fileID: 854561200296316574}
   - component: {fileID: 7118391125208631728}
   - component: {fileID: 2160142925077211412}
   - component: {fileID: 1149385190356185338}
-=======
-  - component: {fileID: 8410687318845479897}
-  - component: {fileID: 4214471598888624636}
-  - component: {fileID: 3831637727758702425}
-  - component: {fileID: 4275794394104291215}
->>>>>>> Stashed changes
   m_Layer: 0
   m_Name: Cama
   m_TagString: Untagged
@@ -30,61 +19,36 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-<<<<<<< Updated upstream
 --- !u!4 &854561200296316574
-=======
---- !u!4 &8410687318845479897
->>>>>>> Stashed changes
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-<<<<<<< Updated upstream
   m_GameObject: {fileID: 1686439274780037603}
   serializedVersion: 2
   m_LocalRotation: {x: -0.49991274, y: 0.50008726, z: 0.49991274, w: 0.50008726}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-=======
-  m_GameObject: {fileID: 6074586960417665574}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0.49991274, y: 0.50008726, z: 0.49991274, w: 0.50008726}
-  m_LocalPosition: {x: 4.722, y: -1.254, z: 9.07476}
->>>>>>> Stashed changes
   m_LocalScale: {x: 0.79965, y: 0.79965, z: 0.79965}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -89.98, y: 90, z: 0}
-<<<<<<< Updated upstream
 --- !u!33 &7118391125208631728
-=======
---- !u!33 &4214471598888624636
->>>>>>> Stashed changes
 MeshFilter:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-<<<<<<< Updated upstream
   m_GameObject: {fileID: 1686439274780037603}
   m_Mesh: {fileID: -7506010178514860315, guid: 129ca9016366fa645a70fc2202b81ae4, type: 3}
 --- !u!23 &2160142925077211412
-=======
-  m_GameObject: {fileID: 6074586960417665574}
-  m_Mesh: {fileID: -7506010178514860315, guid: 129ca9016366fa645a70fc2202b81ae4, type: 3}
---- !u!23 &3831637727758702425
->>>>>>> Stashed changes
 MeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-<<<<<<< Updated upstream
   m_GameObject: {fileID: 1686439274780037603}
-=======
-  m_GameObject: {fileID: 6074586960417665574}
->>>>>>> Stashed changes
   m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
@@ -129,21 +93,13 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
-<<<<<<< Updated upstream
 --- !u!64 &1149385190356185338
-=======
---- !u!64 &4275794394104291215
->>>>>>> Stashed changes
 MeshCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-<<<<<<< Updated upstream
   m_GameObject: {fileID: 1686439274780037603}
-=======
-  m_GameObject: {fileID: 6074586960417665574}
->>>>>>> Stashed changes
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
