@@ -1,9 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\hwl\\Desktop\\My project\\",
+  "WorkspaceRootPath": "C:\\Users\\hwl\\Downloads\\3DModels\\General\\Edificio\\My project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|c:\\users\\hwl\\desktop\\my project\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|c:\\users\\hwl\\downloads\\3dmodels\\general\\edificio\\my project\\assets\\scripts\\openableelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\openableelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|c:\\users\\hwl\\downloads\\3dmodels\\general\\edificio\\my project\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -19,10 +23,23 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "OpenableElement.cs",
+              "DocumentMoniker": "C:\\Users\\hwl\\Downloads\\3DModels\\General\\Edificio\\My project\\Assets\\scripts\\OpenableElement.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\OpenableElement.cs",
+              "ToolTip": "C:\\Users\\hwl\\Downloads\\3DModels\\General\\Edificio\\My project\\Assets\\scripts\\OpenableElement.cs",
+              "RelativeToolTip": "Assets\\scripts\\OpenableElement.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T08:19:37.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "PlayerController.cs",
-              "DocumentMoniker": "C:\\Users\\hwl\\Desktop\\My project\\Assets\\scripts\\PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\hwl\\Downloads\\3DModels\\General\\Edificio\\My project\\Assets\\scripts\\PlayerController.cs",
               "RelativeDocumentMoniker": "Assets\\scripts\\PlayerController.cs",
-              "ToolTip": "C:\\Users\\hwl\\Desktop\\My project\\Assets\\scripts\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\hwl\\Downloads\\3DModels\\General\\Edificio\\My project\\Assets\\scripts\\PlayerController.cs",
               "RelativeToolTip": "Assets\\scripts\\PlayerController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
