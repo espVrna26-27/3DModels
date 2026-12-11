@@ -1,21 +1,21 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ihub" at "2026-12-09T08:18:48.2208624Z"
 Built from '6000.4/staging' branch; Version is '6000.4.0f1 (8cf496087c8f) revision 9237654'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26300) Core' Language: 'es' Physical Memory: 32581 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ihub" at "2026-12-11T12:31:21.7803031Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-09T08:18:48Z
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 4900, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+Date: 2026-12-11T12:31:21Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11748, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              5f5182b2db9b4088834c3b8b48e3099a
-  Correlation Id:          dc02050e6699aacba930037cea80e53b
-  External correlation Id: 5112700610087300591
+  Session Id:              dbf6d64aaa2243cb9407bb7a12289dbb
+  Correlation Id:          ed6da7613df4c348a7b59f7f926b4b9b
+  External correlation Id: 4142788015546519995
   Machine Id:              u+0Lkfp1c7x5V0IQVGIuGhQVZN4=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ihub" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ihub-notifications" at "2026-12-09T08:18:48.2690354Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ihub" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ihub-notifications" at "2026-12-11T12:31:21.8258492Z"
 [Licensing::Module] Licensing Background thread has ended after 0.05s
 
 COMMAND LINE ARGUMENTS:
@@ -30,7 +30,7 @@ C:/Users/ihub/Documents/GitHub/3DModels/espVRna_VFX
 -logFile
 Logs/AssetImportWorker1.log
 -srvPort
-49637
+62570
 -licensingIpc
 LicenseClient-ihub
 -force-d3d12
@@ -79,14 +79,12 @@ C:/Users/ihub/Documents/GitHub/3DModels/espVRna_VFX
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [17004]  Target information:
+Player connection [25496]  Target information:
 
-Player connection [17004]  * "[IP] 172.20.27.215 [Port] 0 [Flags] 2 [Guid] 2748236133 [EditorId] 2748236133 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-8P62PS4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [25496]  * "[IP] 172.20.27.203 [Port] 0 [Flags] 2 [Guid] 538050231 [EditorId] 538050231 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-8P62PS4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [17004]  * "[IP] 172.22.64.1 [Port] 0 [Flags] 2 [Guid] 2748236133 [EditorId] 2748236133 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-8P62PS4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
-
-Player connection [17004] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [17004] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [25496] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [25496] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 9
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -98,7 +96,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 2.96 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 2.86 ms, found 4 plugins.
 Initialize engine version: 6000.4.0f1 (8cf496087c8f)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.4.0f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path C:/Users/ihub/Documents/GitHub/3DModels/espVRna_VFX/Assets
@@ -116,7 +114,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.4.0f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.4.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.4.0f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56320
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56440
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
@@ -128,9 +126,9 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.0f1/E
   Type: Assigned
   Expiration: Unlimited
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
-Registered in 0.003413 seconds.
+Registered in 0.003437 seconds.
 Native extension for Android target not found
-Android Extension - Scanning For ADB Devices 188 ms
+Android Extension - Scanning For ADB Devices 198 ms
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -138,23 +136,23 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.600 seconds
-Domain Reload Profiling: 998ms
-	BeginReloadAssembly (112ms)
-	RebuildCommonClasses (34ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (60ms)
-	LoadAllAssembliesAndSetupDomain (180ms)
-		LoadAssemblies (110ms)
-		AnalyzeDomain (172ms)
-			TypeCache.Refresh (171ms)
-				TypeCache.ScanAssembly (159ms)
-	FinalizeReload (601ms)
+- Finished resetting the current domain, in  0.574 seconds
+Domain Reload Profiling: 931ms
+	BeginReloadAssembly (102ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (53ms)
+	LoadAllAssembliesAndSetupDomain (163ms)
+		LoadAssemblies (99ms)
+		AnalyzeDomain (155ms)
+			TypeCache.Refresh (154ms)
+				TypeCache.ScanAssembly (142ms)
+	FinalizeReload (574ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (310ms)
-			BeforeProcessingInitializeOnLoad (72ms)
-			ProcessInitializeOnLoadAttributes (96ms)
-			ProcessInitializeOnLoadMethodAttributes (48ms)
+			InitializePlatformSupportModulesInManaged (312ms)
+			BeforeProcessingInitializeOnLoad (69ms)
+			ProcessInitializeOnLoadAttributes (87ms)
+			ProcessInitializeOnLoadMethodAttributes (44ms)
 ========================================================================
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
@@ -197,113 +195,46 @@ Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.
 Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
 Symbol file LoadedFromMemory is not a mono symbol file
 Symbol file LoadedFromMemory is not a mono symbol file
+Refreshing native plugins compatible for Editor in 2.15 ms, found 4 plugins.
 Native extension for Android target not found
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 2.19 ms, found 4 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 [Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.519 seconds
-Domain Reload Profiling: 2741ms
-	BeginReloadAssembly (162ms)
+- Finished resetting the current domain, in  1.393 seconds
+Domain Reload Profiling: 2462ms
+	BeginReloadAssembly (143ms)
 		DisableScriptedObjects (5ms)
-		CreateAndSetChildDomain (26ms)
-	RebuildCommonClasses (31ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (103ms)
-	LoadAllAssembliesAndSetupDomain (914ms)
-		LoadAssemblies (457ms)
-		AnalyzeDomain (541ms)
-			TypeCache.Refresh (434ms)
-				TypeCache.ScanAssembly (410ms)
-			BuildScriptInfoCaches (95ms)
-			ResolveRequiredComponents (10ms)
-	FinalizeReload (1520ms)
+		CreateAndSetChildDomain (23ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (91ms)
+	LoadAllAssembliesAndSetupDomain (797ms)
+		LoadAssemblies (399ms)
+		AnalyzeDomain (475ms)
+			TypeCache.Refresh (379ms)
+				TypeCache.ScanAssembly (358ms)
+			BuildScriptInfoCaches (84ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1393ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (19ms)
-			BeforeProcessingInitializeOnLoad (182ms)
-			ProcessInitializeOnLoadAttributes (814ms)
-			ProcessInitializeOnLoadMethodAttributes (269ms)
-			AfterProcessingInitializeOnLoad (6ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			BeforeProcessingInitializeOnLoad (163ms)
+			ProcessInitializeOnLoadAttributes (739ms)
+			ProcessInitializeOnLoadMethodAttributes (264ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Refreshing native plugins compatible for Editor in 2.27 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 2.60 ms, found 4 plugins.
 Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 10929 unused Assets / (22.9 MB). Loaded Objects now: 11807.
-Memory consumption went from 233.7 MB to 210.8 MB.
-Total: 20.676100 ms (FindLiveObjects: 1.059400 ms CreateObjectMapping: 0.893500 ms MarkObjects: 13.068700 ms  DeleteObjects: 5.652400 ms)
+Unloading 10929 unused Assets / (22.8 MB). Loaded Objects now: 11810.
+Memory consumption went from 234.0 MB to 211.2 MB.
+Total: 18.241000 ms (FindLiveObjects: 0.833700 ms CreateObjectMapping: 0.808100 ms MarkObjects: 11.238000 ms  DeleteObjects: 5.354900 ms)
 
-========================================================================
-Received Import Request.
-  Time since last request: 420591.222063 seconds.
-  path: Packages/com.unity.visualeffectgraph/ShaderGraph/1_VFXGraph Lit.shadergraph
-  importAddress: Guid(137d4a6f53750e948a2ec724b8986a02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Packages/com.unity.visualeffectgraph/ShaderGraph/1_VFXGraph Lit.shadergraph using Guid(137d4a6f53750e948a2ec724b8986a02) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'dbc5de59640b9722bfaa9638bccdcde5') in 2.9458813 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=73d3a2cb32af078992894e83a5975d57 DependenciesID=5322132ecbab22738b91fca848de779d StaticDependenciesID=0ba7bb799ddd52709a31075a2e272f97 
-Number of updated asset objects reloaded before import = 1Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000064 seconds.
-  path: Packages/com.unity.visualeffectgraph/ShaderGraph/VFXDefault.shadergraph
-  importAddress: Guid(16dbac556be7c00448dd113d83bf05e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Packages/com.unity.visualeffectgraph/ShaderGraph/VFXDefault.shadergraph using Guid(16dbac556be7c00448dd113d83bf05e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '371f574cd853bbcb7174b9df7db6335d') in 0.1764863 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d7b551454b62e7dfe177511d9d2e4947 DependenciesID=2bd2df0e3e933cd285cbd1a8043f4042 StaticDependenciesID=1386e433dc913ea140ae62c2e32813f1 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.422752 seconds.
-  path: Packages/com.unity.visualeffectgraph/Textures/Default6Way_N.png
-  importAddress: Guid(4ff3d8b4bffa5408d8746a9030024da0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Packages/com.unity.visualeffectgraph/Textures/Default6Way_N.png using Guid(4ff3d8b4bffa5408d8746a9030024da0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)[Licensing::Client] Successfully resolved entitlement details
- -> (Import Result ID: 'e7b0f33c995b348201650d4805fb2017') in 0.0193077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebe0234cd6008a87cad9ccfae2bd67ea DependenciesID=58ecd37a2d843a29a1a2ee5a1d9a1beb StaticDependenciesID=7dc044450be2c5211f0f61957fa16e56 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Packages/com.unity.visualeffectgraph/Textures/SignedDistanceField.asset
-  importAddress: Guid(5c2949c31aafddd4e8011ffdebb8fdf7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Packages/com.unity.visualeffectgraph/Textures/SignedDistanceField.asset using Guid(5c2949c31aafddd4e8011ffdebb8fdf7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'eb2775926ac6fefa3dc76092cabd0b8f') in 0.0428534 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2af935c1cc6a9cfbd680e4969835f072 DependenciesID=66ae5bb97595fdcb3f1f8e591ccdbe0a StaticDependenciesID=529639c3282b5035c5ee180057694059 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Packages/com.unity.visualeffectgraph/Textures/TileableGradientNoise.asset
-  importAddress: Guid(957f5b57c432f1f45bb6af0c652e917e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Packages/com.unity.visualeffectgraph/Textures/TileableGradientNoise.asset using Guid(957f5b57c432f1f45bb6af0c652e917e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '27366fb5636aaf9bc2a91c3e5d629cbf') in 0.0095835 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3230f14c89c095c2ba294fa4396d8246 DependenciesID=832cc7b5e062c73859c67d948ac2811f StaticDependenciesID=d31b8bf79e90165e7c52d42191e7d1e4 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Packages/com.unity.visualeffectgraph/Textures/DefaultParticle.tga
-  importAddress: Guid(276d9e395ae18fe40a9b4988549f2349) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Packages/com.unity.visualeffectgraph/Textures/DefaultParticle.tga using Guid(276d9e395ae18fe40a9b4988549f2349) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'c6f63ee38c57ee1b82ae24905903c422') in 0.0073873 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2c0b59a5669b00347a3f389f5fd68988 DependenciesID=8fc5e67236ab108656894e084d70c693 StaticDependenciesID=bdbbe06effff6c5b1a36443d689e7615 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Packages/com.unity.visualeffectgraph/Textures/Noise.tga
-  importAddress: Guid(1d8481de16af723418a688958c41224b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Packages/com.unity.visualeffectgraph/Textures/Noise.tga using Guid(1d8481de16af723418a688958c41224b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '194006b31bacdfc42329d34f044773a4') in 0.0086516 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f739858ac800d7a7918ff8fb99d9ba06 DependenciesID=bae5a90bef77ca57e51c1410697374c8 StaticDependenciesID=feea3fc273134ac929cd48242e470c48 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000064 seconds.
-  path: Packages/com.unity.visualeffectgraph/Textures/Default6Way_P.png
-  importAddress: Guid(4806d2548b64f4018b347f2837f01fff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Packages/com.unity.visualeffectgraph/Textures/Default6Way_P.png using Guid(4806d2548b64f4018b347f2837f01fff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '4d8465b9554b421c94faac2809551946') in 0.0061097 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e714ec2bb500357fb9b1a9ff2b161065 DependenciesID=e30b0b55a92ae07c4a97c698405ca605 StaticDependenciesID=402a8f21f9fd5376e61bd387b422b0f9 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorker is now disconnected from the server
-Process exiting
-Exiting without the bug reporter. Application will terminate with return code 0
