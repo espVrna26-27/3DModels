@@ -257,3 +257,10 @@
 {"ts":"2026-12-15T12:02:03.713Z","spanId":"7fe73848f26b0ab9","component":"unity","name":"mcp","kind":"event","level":"info","data":{"message":"[Idle]"}}
 {"ts":"2026-12-15T12:02:03.715Z","spanId":"55ddc345379b0b33","component":"unity","name":"mcp","kind":"event","level":"info","data":{"message":"[Idle]"}}
 {"ts":"2026-12-15T12:02:03.730Z","spanId":"6e19b58b709d653b","component":"unity","name":"mcp","kind":"event","level":"info","data":{"message":"[Idle]"}}
+{"ts":"2026-12-15T12:12:02.159Z","spanId":"8b598086b5dab130","component":"unity","name":"mcp","kind":"event","level":"info","data":{"message":"Deleted discovery files"}}
+{"ts":"2026-12-15T12:12:02.164Z","spanId":"c47a95ff9362c4ed","component":"unity","name":"mcp","kind":"event","level":"info","data":{"message":"UnityMCPBridge stopped."}}
+{"ts":"2026-12-15T12:12:02.168Z","spanId":"d54b2bed0944dd40","component":"unity","name":"relay.message","kind":"event","level":"debug","data":{"direction":"sent","protocol":"relay","messageType":"RELAY_SHUTDOWN","size":117,"payload":{"type":"RELAY_SHUTDOWN","id":"aab7066e-5413-4b89-9f60-8328e7a39929","clientId":null,"message":null,"timestamp":null}}}
+{"ts":"2026-12-15T12:12:02.169Z","pid":7440,"component":"relay","name":"log","kind":"log","level":"info","spanId":"01e13fb88c7b4f76","data":{"message":"Shutdown request received from client editor-25156-y0f5ih"}}
+{"ts":"2026-12-15T12:12:02.170Z","pid":7440,"component":"relay","name":"log","kind":"log","level":"info","spanId":"104e4bb37185479f","data":{"message":"Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client"}}
+{"ts":"2026-12-15T12:12:02.171Z","pid":7440,"component":"relay","name":"log","kind":"log","level":"info","spanId":"971d12ff51ea446c","data":{"message":"Shutdown: Initiating graceful shutdown: Shutdown requested by client"}}
+{"ts":"2026-12-15T12:12:02.353Z","spanId":"7abb367514ffa07e","component":"unity","name":"connection.state_change","kind":"event","level":"info","data":{"oldState":"Running","newState":"Connecting","error":""}}
