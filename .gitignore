@@ -1,1 +1,16 @@
-/espVRna_VFX/Library/
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Bb]uild/
+[Bb]uilds/
+[Uu]ser[Ss]ettings/
+
+# Visual Studio
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user

@@ -1,0 +1,5 @@
+{
+  "name": "BlocVFX.Runtime",
+  "rootNamespace": "BlocVFX",
+  "autoReferenced": true
+}

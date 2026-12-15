@@ -1,0 +1,7 @@
+{
+  "name": "BlocVFX.Editor",
+  "rootNamespace": "BlocVFX.Editor",
+  "references": ["BlocVFX.Runtime"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
